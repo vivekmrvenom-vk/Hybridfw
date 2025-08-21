@@ -1,0 +1,25 @@
+<suite name="Suite">
+<groups>
+<run>
+<include name="Sanity"/>
+<include name="Regression"/>
+<!-- <include name="master" />  -->
+<!--  <exclude name="" />  -->
+</run>
+</groups>
+<listeners>
+<listener class-name="utilities.Externalreportmanage"/>
+
+</listeners>
+<test thread-count="5" name="Test">
+<parameter name="os" value="Windows"/>
+<parameter name="browser" value="chrome"/>
+<classes>
+<class name="testcase.Accregtest"/>
+<class name="testcase.Loginclass"/>
+<!--  <class name="testCases.TC_003_LoginDDT"/>  -->
+</classes>
+</test>
+<!--  Test  -->
+</suite>
+<!--  Suite  -->
